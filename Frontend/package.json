@@ -3,6 +3,7 @@
     "axios": "^1.12.2",
     "bootstrap": "^5.3.8",
     "lucide-react": "^0.546.0",
-    "react-router-dom": "^7.9.4"
+    "react-router-dom": "^7.9.4",
+    "vite": "^8.0.4"
   }
 }
